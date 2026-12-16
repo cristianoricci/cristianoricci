@@ -1,16 +1,28 @@
-## Hi there 👋
+# Olá, eu sou o Cristiano Ricci
 
-<!--
-**cristianoricci/cristianoricci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor em transição de carreira, com pós-graduação em Desenvolvimento Full Stack pela PUC-Rio. Meu foco atual é aprofundar **Python** — fundamentos, APIs REST, SQL e testes — sem perder a visão fullstack de como front-end, back-end e banco de dados se comunicam.
 
-Here are some ideas to get you started:
+Também estudo o uso de IA no desenvolvimento: uso ferramentas de IA para acelerar o trabalho, mas estou construindo a base para revisar, testar e explicar o código que elas geram.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projeto em destaque
+
+**Flutuar Parapente** — sistema de gestão de alunos de uma escola de voo livre, construído como MVP da pós-graduação:
+
+- [flutuar-backend](https://github.com/cristianoricci/flutuar-backend) — API REST em Python/Flask, com SQLite, documentação Swagger, Docker e consumo de API externa de clima.
+- [flutuar-react](https://github.com/cristianoricci/flutuar-react) — interface em React que consome a API, com rotas, hooks, CRUD completo e painel de condições de voo.
+
+## Outros projetos
+
+- [automacao_email_py](https://github.com/cristianoricci/automacao_email_py) — automação em Python com PyAutoGUI para geração e envio de relatório de vendas.
+- [flutuar-frontend](https://github.com/cristianoricci/flutuar-frontend) — versão do front-end do Flutuar em HTML, CSS e JavaScript puro.
+
+## Tecnologias que venho praticando
+
+Python · Flask · FastAPI (estudando) · React · JavaScript · SQL/PostgreSQL · Git/GitHub · Linux · Docker
+
+## Atualmente estudando
+
+- Fundamentos de Python com profundidade
+- Testes automatizados
+- Engenharia de software
+- Inteligência artificial aplicada ao desenvolvimento
